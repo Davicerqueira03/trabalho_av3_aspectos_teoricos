@@ -1,0 +1,12 @@
+// Fatorial de n com laço enquanto
+var n: int = 5;
+var fat: int = 1;
+var i: int = 1;
+
+enquanto (i <= n) {
+    fat = fat * i;
+    i = i + 1;
+}
+
+escreva("fatorial:");
+escreva(fat);

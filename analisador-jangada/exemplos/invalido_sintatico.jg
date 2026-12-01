@@ -1,0 +1,8 @@
+// Erros sintáticos: o analisador se recupera no próximo ';'
+var x: int = 10
+var y: int = 20;
+x = (x + 2;
+escreva(x);
+se x > 5 {
+    escreva(x);
+}

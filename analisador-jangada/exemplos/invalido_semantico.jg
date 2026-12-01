@@ -1,0 +1,15 @@
+// Erros semânticos: a sintaxe está certa, o significado não
+var idade: int = 20;
+var nome: texto = "Ana";
+var media: real = 7;          // ok: int vira real
+var idade: int = 30;          // S1: já declarada
+idade = 18.5;                 // S3: real em variável int
+total = idade + 1;            // S2: total não foi declarada
+se (idade) {                  // S7: condição int
+    var dobro: int = idade * 2;
+    escreva(nome + idade);    // S4: texto + int
+}
+escreva(dobro);               // S2: dobro só existe dentro do se
+enquanto (nao nome) {         // S6: nao exige bool
+    media = media - 1;
+}

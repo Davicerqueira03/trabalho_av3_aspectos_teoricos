@@ -1,0 +1,5 @@
+// Erros léxicos: cada um é apontado e a análise continua
+var preco: real = 10.;
+var taxa: real = 2e;
+var custo$: int = 1;
+escreva("fim\q");

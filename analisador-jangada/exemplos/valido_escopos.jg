@@ -1,0 +1,21 @@
+// Escopos aninhados: cada bloco enxerga as variáveis de fora
+var total: int = 0;
+var limite: int = 3;
+var contador: int;
+
+contador = 0;
+enquanto (contador < limite) {
+    var dobro: int = contador * 2;
+    total = total + dobro;
+    se (total > 4) {
+        var total: real = 0.5;    // esconde o total de fora (aviso A3)
+        escreva(total);
+    }
+    contador = contador + 1;
+}
+{
+    var mensagem: texto = "fim: " + "ok";
+    escreva(mensagem);
+}
+escreva(total);
+var sobra: bool = nao verdadeiro;   // declarada e nunca lida (aviso A2)

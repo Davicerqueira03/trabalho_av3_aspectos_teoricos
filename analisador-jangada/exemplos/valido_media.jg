@@ -1,0 +1,19 @@
+// Média de duas notas e situação do aluno
+var nota1: real = 8.5;
+var nota2: real = 6.0;
+var faltas: int = 3;
+var media: real;
+var aprovado: bool;
+
+media = (nota1 + nota2) / 2;
+aprovado = media >= 7.0 e faltas <= 10;
+
+se (aprovado) {
+    escreva("Aprovado");
+} senao se (media >= 4.0) {
+    var falta: real = 7.0 - media;
+    escreva("Recuperação, faltam:");
+    escreva(falta);
+} senao {
+    escreva("Reprovado");
+}
